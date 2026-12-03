@@ -1,0 +1,22 @@
+# Core (Phase 1)
+torch
+einops
+jaxtyping
+numpy
+matplotlib
+pandas
+tqdm
+pytest
+jupyter
+ipykernel
+
+# Interpretability (Week 4+)
+transformer_lens
+nnsight
+
+# Later phases. Uncomment when you reach them.
+# transformers
+# peft            # LoRA fine-tuning (Week 6)
+# scikit-learn    # probe baselines and ROC utilities (Week 7)
+# inspect-ai      # Week 5
+# control-arena   # Week 5. Check the current install instructions in its docs.

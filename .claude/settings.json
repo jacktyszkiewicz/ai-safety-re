@@ -1,0 +1,10 @@
+{
+  "outputStyle": "socratic-tutor",
+  "permissions": {
+    "deny": [
+      "Edit(/exercises/**)",
+      "Edit(/drills/**)",
+      "Edit(/src/aisre/core/**)"
+    ]
+  }
+}

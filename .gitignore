@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments and secrets
+.env
+.venv/
+*.key
+
+# Data, weights, activations (too large for git)
+data/
+checkpoints/
+activations/
+*.pt
+*.safetensors
+*.npy
+wandb/
+
+# Claude Code local settings
+.claude/settings.local.json
