@@ -10,5 +10,7 @@
     "*": false
   },
   "python.testing.pytestEnabled": true,
-  "python.testing.pytestArgs": ["tests"]
+  "python.testing.pytestArgs": ["tests"],
+  "python.defaultInterpreterPath": "/home/jack/ARENA_materials/.venv/bin/python",
+  "python.terminal.activateEnvironment": true
 }
