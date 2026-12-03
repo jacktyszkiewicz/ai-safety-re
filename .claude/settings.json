@@ -1,10 +1,13 @@
 {
   "outputStyle": "socratic-tutor",
   "permissions": {
+    "additionalDirectories": ["/home/jack/ARENA_materials"],
     "deny": [
       "Edit(/exercises/**)",
       "Edit(/drills/**)",
-      "Edit(/src/aisre/core/**)"
+      "Edit(/src/aisre/core/**)",
+      "Edit(//home/jack/ARENA_materials/**)",
+      "Read(//home/jack/ARENA_materials/**/solutions*)"
     ]
   }
 }

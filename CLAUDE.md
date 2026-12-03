@@ -30,5 +30,6 @@ When I say "review", act like a demanding interviewer. List issues as questions 
 Skip basic linear algebra, calculus, and Python syntax. Anchor new ideas in signal processing, linear operators, state-space dynamics, and detection theory (ROC, Pd/Pfa, CFAR, sequential tests). Be direct and rigorous, no filler. Push back when a claim outruns the evidence, or when a threshold has no operating point (state it as FPR / audit budget).
 
 ## Commands
-- Activate env: `conda activate aisafety`
+- Activate env (Phase 1): `source ~/ARENA_materials/.venv/bin/activate`
+- Activate env (Week 5+): `conda activate aisafety`
 - Run tests: `pytest -q`
