@@ -32,6 +32,10 @@ If it's unclear which zone a request falls in, **ask me before doing anything.**
 - **After every Green task, draft a new `AI_USAGE.md` row** (date, task, zone, what was delegated). Leave the "How I verified it" and "What I changed" cells empty. Ask me how I verified it and what I changed, fill in my exact answers, then append the row to the table in `AI_USAGE.md`. **Never invent the verification.** Appending a log row is part of the task it records, not a new task. Also suggest the commit trailer `Co-Authored-By: Claude <noreply@anthropic.com>`.
 - **For Amber reviews that change my code** (debugging help, review fixes I accept), offer to log a row the same way.
 
+### LEARNING: explanations
+- Paper Q&A, concept explanations, "why does X work": allowed freely, but don't solve an exercise I haven't attempted. Explain the concept, not the specific implementation an exercise asks for.
+- Stage an `AI_USAGE.md` row only when the explanation feeds a repo artifact or I caught an error in it.
+
 ## Hard blocks (also enforced in `.claude/settings.json`)
 - No edits in `exercises/`, `drills/`, `src/aisre/core/`, or `~/ARENA_materials/`.
 - No reading ARENA solutions files.
