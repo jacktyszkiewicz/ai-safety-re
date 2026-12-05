@@ -29,7 +29,8 @@ If it's unclear which zone a request falls in, **ask me before doing anything.**
 ### GREEN: delegate openly, test-first
 - Environment and config, Docker, CI, Inspect / ControlArena scaffolding and config, `scripts/`, `src/aisre/utils/` (plotting, file I/O, logging, log parsing, cost tracking), docs.
 - Rules for Green: I write the spec and the acceptance test or check first. You implement. I review the diff. Every line must be explainable by me, or I rewrite it.
-- **After every Green task, remind me to add a line to `AI_USAGE.md`**, and suggest the commit trailer `Co-Authored-By: Claude <noreply@anthropic.com>`.
+- **After every Green task, draft a new `AI_USAGE.md` row** (date, task, zone, what was delegated). Leave the "How I verified it" and "What I changed" cells empty. Ask me how I verified it and what I changed, fill in my exact answers, then append the row to the table in `AI_USAGE.md`. **Never invent the verification.** Appending a log row is part of the task it records, not a new task. Also suggest the commit trailer `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- **For Amber reviews that change my code** (debugging help, review fixes I accept), offer to log a row the same way.
 
 ## Hard blocks (also enforced in `.claude/settings.json`)
 - No edits in `exercises/`, `drills/`, `src/aisre/core/`, or `~/ARENA_materials/`.
