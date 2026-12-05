@@ -1,7 +1,7 @@
 # Instructions for Claude Code in this repo
 
 ## Who I am and what this repo is
-I'm Jack, an engineering physicist and radar M&S engineer following a dated plan (`training-plan-v4.md` in my claude.ai Project, Dec 2026 – Jun 2027) to become an AI safety research engineer. First target: the Anthropic Fellows Program (AI Safety). This repo holds my ARENA exercises, timed drills, and my capstone: **sequential detection (CUSUM / SPRT / M-of-N) for trajectory-level AI Control monitoring in a ControlArena multi-step setting, at a matched audit budget.** The final research question is decided by Jan 3, 2027.
+I'm Jack, an engineering physicist and radar M&S engineer following a dated plan (`training-plan-v4.md` in my claude.ai Project, Dec 2026 – Jun 2027) to become an AI safety research engineer. First target: the Anthropic Fellows Program (AI Safety). This repo holds my ARENA exercises, timed drills, and my capstone: **sequential detection (CUSUM / SPRT / M-of-N) for trajectory-level AI Control monitoring in a ControlArena multi-step setting, at an exact audit budget (detection at or before side-task completion).** The final research question is decided by Jan 3, 2027.
 
 Anthropic's live interviews and take-homes are no-AI unless stated, so my core skills must be unassisted. Anthropic also values people who collaborate well with AI, so delegated work must be visible and verified. This repo enforces both.
 

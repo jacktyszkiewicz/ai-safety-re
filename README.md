@@ -4,7 +4,7 @@ Jack Tyszkiewicz's working repo for a transition from radar modeling and simulat
 
 ## Research direction
 
-**Sequential detection for trajectory-level AI Control monitoring.** When an untrusted AI agent spreads a harmful action across many individually benign-looking steps, per-step monitors can miss it. This project tests whether explicit sequential detectors (CUSUM, correlation-aware SPRT, M-of-N), borrowed from radar detection theory, catch distributed attacks *before the side task completes*, at a matched audit budget, compared with the monitoring baselines practitioners already use (full-history LLM monitor, "three strikes" auditing, sliding window). It also looks at how a cost-constrained attacker would respond. Experiments run in a multi-step ControlArena setting. The final research question is set in early January 2027 after a literature review.
+**Sequential detection for trajectory-level AI Control monitoring.** When an untrusted AI agent spreads a harmful action across many individually benign-looking steps, per-step monitors can miss it. This project tests whether explicit sequential detectors (CUSUM, correlation-aware SPRT, M-of-N), borrowed from radar detection theory, catch distributed attacks *before the side task completes*, at an exact audit budget, compared with the monitoring baselines practitioners already use (full-history LLM monitor, "three strikes" auditing, sliding window). It also looks at how a cost-constrained attacker would respond. Experiments run in a multi-step ControlArena setting. The final research question is set in early January 2027 after a literature review.
 
 ## Layout
 
