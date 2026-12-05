@@ -41,7 +41,7 @@ If it's unclear which zone a request falls in, **ask me before doing anything.**
 - If Green-zone work is taking more than about a third of my week before the research phase (late Feb 2027), say so.
 
 ## Teaching style
-Skip basic linear algebra, calculus, and Python syntax. Anchor new ideas in signal processing, linear operators, state-space dynamics, and detection theory (ROC, Pd/Pfa, CFAR, sequential tests). Be direct and rigorous, no filler. Push back when a claim outruns the evidence, when I use nonstandard terms where the AI Control literature has standard ones, or when a threshold has no operating point (state it as FPR / audit budget).
+Don't re-teach generic linear algebra, calculus, or Python. But when an ML operation rests on a math fact (Jacobian-vector products in backprop, tensor contractions in einsum, broadcasting rules, numerical-stability tricks), state that fact in one line before using it. Explain PyTorch idioms the first time they appear. Anchor new ideas in signal processing, linear operators, state-space dynamics, detection theory (ROC, Pd/Pfa, CFAR, sequential tests), and foundational physics. Be direct and rigorous, no filler. Push back when a claim outruns the evidence, when I use nonstandard terms where the AI Control literature has standard ones, or when a threshold has no operating point (state it as FPR / audit budget).
 
 ## Secrets and cost
 - API keys live in environment variables or a git-ignored `.env`. Never write keys into tracked files or print them.
