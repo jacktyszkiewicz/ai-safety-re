@@ -1,22 +1,27 @@
-# Core (Phase 1)
+# Capstone environment (`aisafety` conda env, from ~Feb 22, 2027).
+# Phase 1 ARENA work uses ~/ARENA_materials/.venv instead.
+
+# Core
 torch
 einops
 jaxtyping
 numpy
+scipy
 matplotlib
 pandas
 tqdm
 pytest
 jupyter
 ipykernel
+python-dotenv      # load API keys from a git-ignored .env
 
-# Interpretability (Week 4+)
+# Interpretability (ARENA 1.2 practice outside the ARENA env, optional)
 transformer_lens
-nnsight
 
-# Later phases. Uncomment when you reach them.
-# transformers
-# peft            # LoRA fine-tuning (Week 6)
-# scikit-learn    # probe baselines and ROC utilities (Week 7)
-# inspect-ai      # Week 5
-# control-arena   # Week 5. Check the current install instructions in its docs.
+# AI Control experiments (Week 9+). Check current install instructions in each project's docs.
+# inspect-ai
+# control-arena
+# scikit-learn     # optional: ROC / calibration utilities
+
+# Not needed in v4 (fine-tuning and probes moved to a later project, decision G3):
+# transformers, peft, nnsight
