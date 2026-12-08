@@ -64,7 +64,7 @@ git config core.fileMode false                   # avoid false "changed" files o
 - Only rebase commits you haven't pushed.
 - Keep `Co-Authored-By` trailers when squashing AI-assisted commits.
 
-## 4. Phase 1 environment: ARENA (through ~Feb 21, 2027)
+## 4. Phase 1 environment: ARENA (through ~Feb 23, 2027)
 
 ```bash
 cd ~
@@ -84,9 +84,9 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available(), tor
   Then the exercise's own `import tests` / `import part..._utils` lines resolve.
 - Weights & Biases: `wandb login`.
 
-## 5. Phase 2 environment: `aisafety` conda env (set up in Week 9, Feb 15–21; switch to it when Phase 2 starts Feb 22, 2027)
+## 5. Phase 2 environment: `aisafety` conda env (set up in Week 9, Feb 17–23; switch to it when Phase 2 starts Feb 24, 2027)
 
-Week 9 is the last ARENA week (3.5 AI Control). Install Docker, conda and ControlArena during that week so Phase 2 starts on a working setup. Keep the ARENA venv as the default interpreter until Feb 22.
+Week 9 is the last ARENA week (3.5 AI Control). Install Docker, conda and ControlArena during that week so Phase 2 starts on a working setup. Keep the ARENA venv as the default interpreter until Feb 24.
 
 ```bash
 cd ~
@@ -101,7 +101,7 @@ Then:
 1. Install PyTorch per https://pytorch.org/get-started/locally/.
 2. Install Docker Desktop with the WSL2 backend, and confirm `docker run hello-world` works inside WSL.
 3. Uncomment and install `inspect-ai` and `control-arena`, following their current docs.
-4. On Feb 22, point the VS Code default interpreter at `aisafety` (`conda activate aisafety && which python`).
+4. On Feb 24, point the VS Code default interpreter at `aisafety` (`conda activate aisafety && which python`).
 
 **API keys:** put them in environment variables or a `.env` file. `.env` is git-ignored; never commit keys. Set hard spending limits in every provider dashboard. The project budget cap is $500.
 

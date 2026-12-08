@@ -1,7 +1,7 @@
 # Instructions for Claude Code in this repo
 
 ## Who I am and what this repo is
-I'm Jack, an engineering physicist and radar M&S engineer following a dated plan (`training-plan-v4.md` in my claude.ai Project, Dec 2026 – Jun 2027) to become an AI safety research engineer. First target: the Anthropic Fellows Program (AI Safety). This repo holds my ARENA exercises, timed drills, and my capstone: **sequential detection (CUSUM / SPRT / M-of-N) for trajectory-level AI Control monitoring in a ControlArena multi-step setting, at an exact audit budget (detection at or before side-task completion).** The final research question is decided by Jan 3, 2027.
+I'm Jack, an engineering physicist and radar M&S engineer following a dated plan (`training-plan-v4.md` in my claude.ai Project, Dec 2026 – Jun 2027) to become an AI safety research engineer. First target: the Anthropic Fellows Program (AI Safety). This repo holds my ARENA exercises, timed drills, and my capstone: **sequential detection (CUSUM / SPRT / M-of-N) for trajectory-level AI Control monitoring in a ControlArena multi-step setting, at an exact audit budget (detection at or before side-task completion).** The final research question is decided by Jan 5, 2027.
 
 Anthropic's live interviews and take-homes are no-AI unless stated, so my core skills must be unassisted. Anthropic also values people who collaborate well with AI, so delegated work must be visible and verified. This repo enforces both.
 
@@ -52,6 +52,6 @@ Don't re-teach generic linear algebra, calculus, or Python. But when an ML opera
 - Before any script that calls a paid API, estimate the cost and tell me.
 
 ## Commands
-- Phase 1 (ARENA, through ~Feb 21, 2027): `conda deactivate; source ~/ARENA_materials/.venv/bin/activate`
-- Phase 2 (ControlArena, from ~Feb 22, 2027): `deactivate; conda activate aisafety`
+- Phase 1 (ARENA, through ~Feb 23, 2027): `conda deactivate; source ~/ARENA_materials/.venv/bin/activate`
+- Phase 2 (ControlArena, from ~Feb 24, 2027): `deactivate; conda activate aisafety`
 - Tests: `pytest -q`

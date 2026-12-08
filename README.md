@@ -35,7 +35,7 @@ The rules are enforced in `CLAUDE.md` and `.claude/settings.json` (Claude Code i
 |---|---|
 | 2026-12-02 | Environment set up: WSL2, PyTorch + CUDA, ARENA, Claude Code with guardrails |
 | 2026-12-04 | Plan v4 finalized; AI-use policy and `AI_USAGE.md` added |
-| _2026-12-07_ | _Phase 1 starts: ARENA Chapter 0_ |
+| _2026-12-09_ | _Phase 1 starts: ARENA Chapter 0_ |
 
 ## Setup
 
